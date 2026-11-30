@@ -280,6 +280,7 @@ footer .contact span { user-select: all; }
   .up .when span { display: inline; margin-left: 6px; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+[hidden]{display:none !important}
 .newtag{display:inline-block;vertical-align:middle;margin-left:8px;background:var(--red);color:#fff;font-size:.7rem;letter-spacing:.08em;padding:3px 9px;border-radius:999px}
 .wkcycle{display:block;padding:16px 18px;margin-top:12px;overflow:visible}.wkcycle h3{margin:0 0 10px}.wkcycle ol{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:6px 18px}.wkcycle li{font-size:.94rem}.wkcycle li b{display:inline-block;min-width:64px;color:var(--red)}
 .schedimg{margin-top:12px}
@@ -659,7 +660,8 @@ function refreshDates() {
     var tag = p.querySelector('.promo-status');
     p.hidden = t > e;
     var oneDay = s === e;
-    if (t >= s) { tag.textContent = oneDay ? 'Today' : 'Happening now'; tag.className = 'tag status soon promo-status'; }
+    if (t > e) { tag.textContent = 'Done'; tag.className = 'tag status done promo-status'; }
+    else if (t >= s) { tag.textContent = oneDay ? 'Today' : 'Happening now'; tag.className = 'tag status soon promo-status'; }
     else {
       var n = s - t;
       tag.textContent = oneDay ? (n === 1 ? 'Tomorrow' : 'In ' + n + ' days') : (n === 1 ? 'Starts tomorrow' : 'Starts in ' + n + ' days');
