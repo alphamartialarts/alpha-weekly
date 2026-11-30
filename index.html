@@ -280,6 +280,9 @@ footer .contact span { user-select: all; }
   .up .when span { display: inline; margin-left: 6px; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+.newtag{display:inline-block;vertical-align:middle;margin-left:8px;background:var(--red);color:#fff;font-size:.7rem;letter-spacing:.08em;padding:3px 9px;border-radius:999px}
+.cycle{display:block;padding:16px 18px;margin-top:12px;overflow:visible}.cycle h3{margin:0 0 10px}.cycle ol{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:6px 18px}.cycle li{font-size:.94rem}.cycle li b{display:inline-block;min-width:64px;color:var(--red)}
+.schedimg{margin-top:12px}
 </style>
 <style>body{margin:0}</style>
 </head>
@@ -498,7 +501,7 @@ footer .contact span { user-select: all; }
     </section>
 
     <section aria-labelledby="h-sched">
-      <h2 id="h-sched">2026 Class Schedule</h2>
+      <h2 id="h-sched">2027 Class Schedule <span class="newtag">New</span></h2>
       <div class="tabs" role="tablist" aria-label="Choose days">
         <button id="tab-mw" role="tab" aria-selected="true" aria-controls="p-mw">Mon / Wed</button>
         <button id="tab-tt" role="tab" aria-selected="false" aria-controls="p-tt">Tue / Thu</button>
@@ -512,10 +515,10 @@ footer .contact span { user-select: all; }
           <tbody>
             <tr><td class="t">3:30–4:10p</td><td colspan="2">Boost / Private<span class="appt">By appointment only</span></td></tr>
             <tr><td class="t">4:10–4:50p</td><td>Little Alpha</td><td>Alpha Warrior</td></tr>
-            <tr><td class="t">4:55–5:35p</td><td>Intermediate</td><td>Advanced Plus</td></tr>
-            <tr><td class="t">5:40–6:20p</td><td>B.B.C 1</td><td>Advanced</td></tr>
-            <tr><td class="t">6:25–7:05p</td><td>Alpha Warrior + Little Alpha</td><td class="trial">Trials</td></tr>
-            <tr><td class="t">7:10–8:00p</td><td colspan="2">Fitness</td></tr>
+            <tr><td class="t">4:55–5:35p</td><td>Advanced Plus</td><td class="trial">Trials</td></tr>
+            <tr><td class="t">5:40–6:20p</td><td>Intermediate</td><td>Advanced</td></tr>
+            <tr><td class="t">6:25–7:05p</td><td>Alpha Warrior + Little Alpha</td><td class="span2">Special Team<span class="appt">Coming soon</span></td></tr>
+            <tr><td class="t">7:10–8:00p</td><td colspan="2">B.B.C 1</td></tr>
           </tbody>
         </table>
       </div>
@@ -526,24 +529,21 @@ footer .contact span { user-select: all; }
           <tbody>
             <tr><td class="t">3:30–4:10p</td><td colspan="2">Boost / Private<span class="appt">By appointment only</span></td></tr>
             <tr><td class="t">4:10–4:50p</td><td>Alpha Warrior</td><td>Little Alpha</td></tr>
-            <tr><td class="t">4:55–5:35p</td><td>Advanced</td><td class="trial">Trials</td></tr>
+            <tr><td class="t">4:55–5:35p</td><td>Advanced</td><td>Intermediate</td></tr>
             <tr><td class="t">5:40–6:20p</td><td>Little Alpha</td><td>Alpha Warrior</td></tr>
-            <tr><td class="t">6:25–7:05p</td><td>Intermediate</td><td>Advanced Plus</td></tr>
+            <tr><td class="t">6:25–7:05p</td><td class="trial">Trials</td><td>Advanced Plus</td></tr>
             <tr><td class="t">7:10–8:00p</td><td>Teen &amp; Adult</td><td>B.B.C 2</td></tr>
           </tbody>
         </table>
       </div>
 
       <div class="panel" id="p-fri" role="tabpanel" aria-labelledby="tab-fri" hidden>
-        <div class="fri">
-          <p>Friday is reserved for one of the following, depending on the week:</p>
-          <ul>
-            <li>Poomsae Team Practice</li>
-            <li>Parents’ Night Out</li>
-            <li>Advanced Belt Testing</li>
-            <li>Special Events</li>
-          </ul>
-        </div>
+        <table>
+          <thead><tr><th>Time</th><th>Mat 1</th><th>Mat 2</th></tr></thead>
+          <tbody>
+            <tr><td class="t">4:00–6:00p</td><td>Beast Poomsae Team</td><td class="span2">Special Team<span class="appt">Coming soon · 4:10–6:20</span></td></tr>
+          </tbody>
+        </table>
       </div>
 
       <div class="panel" id="p-sat" role="tabpanel" aria-labelledby="tab-sat" hidden>
@@ -555,10 +555,29 @@ footer .contact span { user-select: all; }
             <tr><td class="t">10:50–11:00a</td><td>Mentoring Time</td></tr>
             <tr><td class="t">11:00–11:40a</td><td>Leadership +</td></tr>
             <tr><td class="t">1:30–3:00p</td><td>Birthday Party</td></tr>
-            <tr><td class="t">9:30–11:30a</td><td>Black Belt Testing</td></tr>
+            <tr><td class="t">—</td><td>Black Belt Testing</td></tr>
           </tbody>
         </table>
       </div>
+
+      <div class="panel cycle">
+        <h3>8-Week Training Cycle</h3>
+        <ol>
+          <li><b>Week 1</b> One Step Sparring &amp; Sparring</li>
+          <li><b>Week 2</b> Hand Technique &amp; Self Defense</li>
+          <li><b>Week 3</b> Poomsae &amp; Target Drill</li>
+          <li><b>Week 4</b> One Step Sparring &amp; Sparring</li>
+          <li><b>Week 5</b> Hand Technique &amp; Self Defense</li>
+          <li><b>Week 6</b> Poomsae &amp; Target Drill</li>
+          <li><b>Week 7</b> Falling Technique</li>
+          <li><b>Week 8</b> Review &amp; Belt Testing</li>
+        </ol>
+      </div>
+
+      <a class="flyer schedimg" href="class-schedule-2027.png" target="_blank" rel="noopener">
+        <img src="class-schedule-2027.png" alt="Alpha 2027 Class Schedule chart with Mon/Wed, Tue/Thu, Friday and Saturday classes on Mat 1 and Mat 2." width="1999" height="1545" loading="lazy">
+        <span>Tap to open or save the full schedule</span>
+      </a>
     </section>
 
   </div>
